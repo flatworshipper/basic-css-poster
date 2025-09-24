@@ -1,0 +1,22 @@
+.poster{
+  font-family: "Libre Baskerville", serif;
+  font-weight: 400;
+  font-style: italic;
+  color: white;
+  text-align: center;
+}
+body{
+    background-color: black;
+}
+#poster-subtext{
+    font-family: serif;
+    font-style: normal;
+}
+#atsui-poster-image{
+    border: 5px solid white;
+    width: 100%;
+}
+#divID1{
+    width: 70%;
+    margin: 25% 15%
+}
